@@ -1,4 +1,4 @@
-# CSE 4165 — Web Programming
+# CSE 4165 - Web Programming
 
 Class notes, lab exercises, and assignments for **CSE 4165: Web Programming**. The repository progresses from static HTML/CSS layouts to client-side JavaScript, then to server-side PHP and MySQL CRUD exercises.
 
